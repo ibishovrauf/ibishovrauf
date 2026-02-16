@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Rauf Ibishov 👋
 
-<!--
-**ibishovrauf/ibishovrauf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Machine Learning Engineer at National AI Center (NAIC)  
+BSc Computer Science (98/100) – French-Azerbaijani University (UFAZ)
 
-Here are some ideas to get you started:
+## 🚀 About Me
+I specialize in Natural Language Processing, Retrieval Systems, and deploying Transformer-based models into production environments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’ve built:
+- Hybrid search systems (BM25 + Dense Retrieval)
+- Query processing systems with DistilBERT
+- Cross-encoder precision ranking pipelines
+- Optimized Transformer models using ONNX & quantization
+
+## 🛠 Tech Stack
+Python • PyTorch • FastAPI • Elasticsearch  
+Transformers • SBERT • DPR • ONNX  
+Docker • AWS • Vector Databases  
+
+## 📊 Interests
+- Efficient LLM systems
+- Low-latency ML deployment
+- Retrieval-Augmented Generation (RAG)
+- Scalable backend systems
+
+📫 Reach me: r.ibishov@ufaz.az
